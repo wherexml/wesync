@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>we-sync</title>
     <link>https://github.com/wherexml/wesync/releases</link>
     <item>
-      <title>we-sync 0.10.1</title>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <title>we-sync 1.0.1</title>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/wherexml/wesync/releases/download/v0.10.1/we-sync-0.10.1-macos-arm64.dmg" length="18957693" type="application/octet-stream" sparkle:edSignature="PVRvw5cElFLVWthx2wRM8x/G2HxjV8JL5AJeiCl1tKY24dVUZjrPSi2R0SysJUh7fWRsz607wSoXKFO9XbP5Dg=="></enclosure>
+      <enclosure url="https://github.com/wherexml/wesync/releases/download/v1.0.1/we-sync-1.0.1-macos-arm64.dmg" length="20493829" type="application/octet-stream" sparkle:edSignature="T4r0i8v2JG4CCNNAADlil8tsjNnkYyuuSOOsAt6Z8MITa6Ro6sMtuGWin4wgv+/31V6QgpkQV9GG7jP8RvueBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 79LPlZDqhWwQyTS2ZfFgbcemyMdeqcUduk0Ru617vEa8fJ6OOzFJc322J1Y1gr1DJvzh8FSMddyCz3Jv3KoZAA==
-length: 1106
+edSignature: jtGEBWbz7stq07gPySybDjFOhlqIVUapueTjjhDGUpqjCQUmv1ZUhWqmqGVBFiLD3yz3PgpWkhR+rcPt0RkmCQ==
+length: 1100
 -->
